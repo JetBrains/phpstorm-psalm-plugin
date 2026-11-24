@@ -34,9 +34,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 public class PsalmTypeInferenceTest {
   private static final TestFixture<Project> projectFixture = phpProjectFixture();
   private final TestFixture<PhpTypeInferenceTestFixture> php =
-    phpTypeInferenceFixture(projectFixture, new PhpTestDataLayout("codeInsight/typeInference").withHome(TEST_DATA_HOME));
-
-  public static final String TEST_DATA_HOME = "/phpstorm/psalm/testData/";
+    phpTypeInferenceFixture(projectFixture, new PhpTestDataLayout("codeInsight/typeInference").withHome(PsalmTypeInferenceTestUtil.TEST_DATA_HOME));
 
 
 

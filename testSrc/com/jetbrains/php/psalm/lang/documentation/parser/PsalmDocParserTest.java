@@ -4,7 +4,7 @@ import com.intellij.openapi.project.Project;
 import com.intellij.testFramework.junit5.TestApplication;
 import com.intellij.testFramework.junit5.fixture.TestFixture;
 import com.jetbrains.php.lang.parser.PhpFileSetParserTestFixture;
-import com.jetbrains.php.psalm.types.PsalmTypeInferenceTest;
+import com.jetbrains.php.psalm.types.PsalmTypeInferenceTestUtil;
 import org.junit.jupiter.api.Test;
 
 import static com.intellij.testFramework.junit5.fixture.FixturesKt.projectFixture;
@@ -13,7 +13,7 @@ import static com.jetbrains.php.lang.parser.PhpFileSetParserTestFixture.phpFileS
 @TestApplication
 public class PsalmDocParserTest {
 
-  public static final String DATA_PATH = PsalmTypeInferenceTest.TEST_DATA_HOME + "parser";
+  public static final String DATA_PATH = PsalmTypeInferenceTestUtil.TEST_DATA_HOME + "parser";
 
   private static final TestFixture<Project> projectFixture = projectFixture();
 

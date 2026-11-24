@@ -14,7 +14,7 @@ import com.jetbrains.php.fixtures.PhpTestDataLayout;
 import com.jetbrains.php.lang.psi.elements.Field;
 import com.jetbrains.php.lang.psi.elements.Method;
 import com.jetbrains.php.lang.psi.elements.PhpClass;
-import com.jetbrains.php.psalm.types.PsalmTypeInferenceTest;
+import com.jetbrains.php.psalm.types.PsalmTypeInferenceTestUtil;
 import org.junit.jupiter.api.Test;
 
 import java.util.Set;
@@ -28,7 +28,7 @@ import static org.junit.jupiter.api.Assertions.assertInstanceOf;
 public class PsalmResolveTest {
   private static final TestFixture<Project> projectFixture = phpProjectFixture();
   private final TestFixture<PhpCodeInsightTestFixture> php =
-    phpCodeInsightFixture(projectFixture, new PhpTestDataLayout("resolve").withHome(PsalmTypeInferenceTest.TEST_DATA_HOME));
+    phpCodeInsightFixture(projectFixture, new PhpTestDataLayout("resolve").withHome(PsalmTypeInferenceTestUtil.TEST_DATA_HOME));
 
   @Test
   public void testExtendedClassConstantReferenceWithWildcard() {

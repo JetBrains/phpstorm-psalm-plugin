@@ -8,7 +8,7 @@ import com.jetbrains.php.fixtures.PhpCodeInsightTestFixture.Companion.phpCodeIns
 import com.jetbrains.php.fixtures.PhpTestDataLayout
 import com.jetbrains.php.fixtures.phpProjectFixture
 import com.jetbrains.php.lang.psi.elements.impl.ArrayCreationExpressionImpl
-import com.jetbrains.php.psalm.types.PsalmTypeInferenceTest
+import com.jetbrains.php.psalm.types.PsalmTypeInferenceTestUtil
 import org.assertj.core.api.Assertions.assertThat
 import org.junit.jupiter.api.BeforeEach
 import org.junit.jupiter.api.Test
@@ -31,7 +31,7 @@ class PsalmNewTagsTest {
     private val projectFixture = phpProjectFixture()
   }
 
-  private val php by phpCodeInsightFixture(projectFixture, PhpTestDataLayout("newTags").withHome(PsalmTypeInferenceTest.TEST_DATA_HOME))
+  private val php by phpCodeInsightFixture(projectFixture, PhpTestDataLayout("newTags").withHome(PsalmTypeInferenceTestUtil.TEST_DATA_HOME))
 
   @TempDir
   private lateinit var psalmFolder: Path

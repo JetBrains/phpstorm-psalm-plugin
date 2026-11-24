@@ -12,7 +12,7 @@ import com.jetbrains.php.PhpIcons;
 import com.jetbrains.php.fixtures.PhpCompletionTestFixture;
 import com.jetbrains.php.fixtures.PhpIndexingModeTest;
 import com.jetbrains.php.fixtures.PhpTestDataLayout;
-import com.jetbrains.php.psalm.types.PsalmTypeInferenceTest;
+import com.jetbrains.php.psalm.types.PsalmTypeInferenceTestUtil;
 
 import java.util.HashMap;
 
@@ -26,7 +26,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 public class PsalmCompletionTest {
   private static final TestFixture<Project> projectFixture = phpProjectFixture();
   private final TestFixture<PhpCompletionTestFixture> php =
-    phpCompletionFixture(projectFixture, new PhpTestDataLayout("completion").withHome(PsalmTypeInferenceTest.TEST_DATA_HOME));
+    phpCompletionFixture(projectFixture, new PhpTestDataLayout("completion").withHome(PsalmTypeInferenceTestUtil.TEST_DATA_HOME));
 
   @PhpIndexingModeTest
   public void testCustomDeclaredTypes(IndexingMode mode) {

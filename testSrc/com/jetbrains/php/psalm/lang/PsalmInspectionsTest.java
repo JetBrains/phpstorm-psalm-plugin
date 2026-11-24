@@ -18,7 +18,7 @@ import com.jetbrains.php.lang.inspections.phpdoc.PhpRedundantDocCommentInspectio
 import com.jetbrains.php.lang.inspections.phpdoc.PhpRedundantVariableDocTypeInspection;
 import com.jetbrains.php.lang.inspections.phpdoc.PhpVarTagWithoutVariableNameInspection;
 import com.jetbrains.php.psalm.lang.inspections.PsalmAdvanceCallableParamsInspection;
-import com.jetbrains.php.psalm.types.PsalmTypeInferenceTest;
+import com.jetbrains.php.psalm.types.PsalmTypeInferenceTestUtil;
 import org.junit.jupiter.api.Test;
 
 import static com.jetbrains.php.PhpInspectionTestFixture.phpInspectionFixture;
@@ -29,7 +29,7 @@ import static com.jetbrains.php.fixtures.PhpTestFixtures.phpProjectFixture;
 public class PsalmInspectionsTest {
   private static final TestFixture<Project> projectFixture = phpProjectFixture();
   private final TestFixture<PhpInspectionTestFixture> php =
-    phpInspectionFixture(projectFixture, new PhpTestDataLayout("codeInsight/inspections").withHome(PsalmTypeInferenceTest.TEST_DATA_HOME));
+    phpInspectionFixture(projectFixture, new PhpTestDataLayout("codeInsight/inspections").withHome(PsalmTypeInferenceTestUtil.TEST_DATA_HOME));
 
   @Test
   public void testUndefinedClassExtendedScalar() {
