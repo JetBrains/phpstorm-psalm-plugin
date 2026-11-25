@@ -1,3 +1,4 @@
+load("@community//build:jps_module.bzl", "jps_module")
 load("@community//platform/build-scripts/bazel-rules:content_module_jar.bzl", "content_module_jar")
 load("@rules_jvm//:jvm.bzl", "jvm_library")
 
@@ -40,11 +41,9 @@ jvm_library(
 ### auto-generated section `build intellij.psalm.remoteInterpreter` end
 
 ### auto-generated section `iml intellij.psalm.remoteInterpreter` start
-exports_files(
-    [
-        "intellij.psalm.remoteInterpreter.iml",
-        "resources/intellij.psalm.remoteInterpreter.xml",
-    ],
-    visibility = ["//visibility:public"],
+jps_module(
+    name = "intellij.psalm.remoteInterpreter",
+    descriptors = ["resources/intellij.psalm.remoteInterpreter.xml"],
+    target = "remoteInterpreter",
 )
 ### auto-generated section `iml intellij.psalm.remoteInterpreter` end
