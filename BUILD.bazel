@@ -11,7 +11,6 @@ dist_plugin(
     jars = {"lib/psalm.jar": ["intellij.psalm"]},
     main_module = "intellij.psalm",
     mode_refused_content_modules = {"frontend": ["intellij.psalm.remoteInterpreter"]},
-    module_descriptors = ["//phpstorm/psalm/remoteInterpreter:resources/intellij.psalm.remoteInterpreter.xml"],
     module_labels = {"intellij.psalm": "//phpstorm/psalm"},
 )
 ### auto-generated section `dev intellij.psalm` end
