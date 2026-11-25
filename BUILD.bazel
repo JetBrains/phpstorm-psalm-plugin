@@ -6,22 +6,13 @@ load("@rules_jvm//:jvm.bzl", "jvm_library")
 
 ### auto-generated section `dev intellij.psalm` start
 dist_plugin(
-    content_modules = ["intellij.psalm.remoteInterpreter"],
+    content_modules = {"intellij.psalm.remoteInterpreter": "//phpstorm/psalm/remoteInterpreter"},
     descriptor = "resources/META-INF/plugin.xml",
-    descriptors = {
-        "//phpstorm/psalm/remoteInterpreter:resources/intellij.psalm.remoteInterpreter.xml": "intellij.psalm.remoteInterpreter.xml",
-    },
-    jars = {
-        "lib/psalm.jar": ["intellij.psalm"],
-    },
+    jars = {"lib/psalm.jar": ["intellij.psalm"]},
     main_module = "intellij.psalm",
-    mode_refused_content_modules = {
-        "frontend": ["intellij.psalm.remoteInterpreter"],
-    },
-    module_labels = {
-        "intellij.psalm": "//phpstorm/psalm:psalm",
-        "intellij.psalm.remoteInterpreter": "//phpstorm/psalm/remoteInterpreter:remoteInterpreter",
-    },
+    mode_refused_content_modules = {"frontend": ["intellij.psalm.remoteInterpreter"]},
+    module_descriptors = ["//phpstorm/psalm/remoteInterpreter:resources/intellij.psalm.remoteInterpreter.xml"],
+    module_labels = {"intellij.psalm": "//phpstorm/psalm"},
 )
 ### auto-generated section `dev intellij.psalm` end
 
