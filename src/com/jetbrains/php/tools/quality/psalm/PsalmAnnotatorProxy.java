@@ -19,6 +19,7 @@ import com.jetbrains.php.util.PhpPathUtils;
 import org.jetbrains.annotations.ApiStatus;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
+import org.jetbrains.annotations.VisibleForTesting;
 
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -41,11 +42,12 @@ public class PsalmAnnotatorProxy extends QualityToolAnnotator<PsalmValidationIns
   }
 
   @Override
-  protected @Nullable List<String> getOptions(@Nullable String filePath, @NotNull QualityToolAnnotatorInfo<PsalmValidationInspection> info) {
+  @Nullable
+  @VisibleForTesting
+  public List<String> getOptions(@Nullable String filePath, @NotNull QualityToolAnnotatorInfo<PsalmValidationInspection> info) {
     List<String> options = getBaseOptions(filePath, info.getProject(), info.getProfile());
     if (options == null) return emptyList();
-    options.add("--output-format=checkstyle");
-    options.add("--monochrome");
+    options.addAll(0, List.of("--output-format=checkstyle", "--monochrome"));
     return options;
   }
   
