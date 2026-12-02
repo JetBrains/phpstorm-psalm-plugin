@@ -1,0 +1,87 @@
+c:com.jetbrains.php.tools.quality.psalm.PsalmBlackList
+- com.jetbrains.php.tools.quality.QualityToolBlackList
+- <init>():V
+- s:getInstance(com.intellij.openapi.project.Project):com.jetbrains.php.tools.quality.psalm.PsalmBlackList
+c:com.jetbrains.php.tools.quality.psalm.PsalmConfiguration
+- com.jetbrains.php.tools.quality.QualityToolConfiguration
+- <init>():V
+- clone():com.jetbrains.php.tools.quality.psalm.PsalmConfiguration
+- clone(com.jetbrains.php.tools.quality.psalm.PsalmConfiguration):com.jetbrains.php.tools.quality.psalm.PsalmConfiguration
+- compareTo(com.jetbrains.php.tools.quality.QualityToolConfiguration):I
+- getId():java.lang.String
+- getInterpreterId():java.lang.String
+- getMaxMessagesPerFile():I
+- getSerializedToolPath():java.lang.String
+- getTimeout():I
+- getToolPath():java.lang.String
+- setSerializedToolPath(java.lang.String):V
+- setTimeout(I):V
+- setToolPath(java.lang.String):V
+c:com.jetbrains.php.tools.quality.psalm.PsalmConfigurationBaseManager
+- com.jetbrains.php.tools.quality.QualityToolConfigurationBaseManager
+- sf:PSALM:java.lang.String
+- <init>():V
+- p:getConfigurationRootName():java.lang.String
+- p:getOldStyleToolPathName():java.lang.String
+- p:getQualityToolType():com.jetbrains.php.tools.quality.QualityToolType
+- p:loadLocal(org.jdom.Element):com.jetbrains.php.tools.quality.psalm.PsalmConfiguration
+c:com.jetbrains.php.tools.quality.psalm.PsalmConfigurationManager
+- com.jetbrains.php.tools.quality.QualityToolConfigurationManager
+- sf:DEFAULT_MAX_MESSAGES_PER_FILE:I
+- <init>(com.intellij.openapi.project.Project):V
+- s:getInstance(com.intellij.openapi.project.Project):com.jetbrains.php.tools.quality.psalm.PsalmConfigurationManager
+a:com.jetbrains.php.tools.quality.psalm.PsalmConfigurationProvider
+- com.jetbrains.php.tools.quality.QualityToolConfigurationProvider
+- <init>():V
+- s:getInstances():com.jetbrains.php.tools.quality.psalm.PsalmConfigurationProvider
+c:com.jetbrains.php.tools.quality.psalm.PsalmMessageProcessor
+- com.jetbrains.php.tools.quality.QualityToolXmlMessageProcessor
+- p:<init>(com.jetbrains.php.tools.quality.QualityToolAnnotatorInfo):V
+- p:addMessage(com.jetbrains.php.tools.quality.QualityToolMessage):V
+- getMessageEnd(java.lang.String):I
+- p:getMessagePrefix():java.lang.String
+- getMessageStart(java.lang.String):I
+- p:getQualityToolType():com.jetbrains.php.tools.quality.psalm.PsalmQualityToolType
+- p:processMessage(java.lang.String):V
+c:com.jetbrains.php.tools.quality.psalm.PsalmOptionsConfiguration
+- com.jetbrains.php.tools.quality.QualityToolsOptionsConfiguration
+- com.intellij.openapi.components.PersistentStateComponent
+- <init>():V
+- getConfig():java.lang.String
+- s:getInstance(com.intellij.openapi.project.Project):com.jetbrains.php.tools.quality.psalm.PsalmOptionsConfiguration
+- getState():com.jetbrains.php.tools.quality.psalm.PsalmOptionsConfiguration
+- isFindUnusedCode():Z
+- isFindUnusedSuppress():Z
+- isShowInfo():Z
+- loadState(com.jetbrains.php.tools.quality.psalm.PsalmOptionsConfiguration):V
+- setConfig(java.lang.String):V
+- setFindUnusedCode(Z):V
+- setFindUnusedSuppress(Z):V
+- setShowInfo(Z):V
+c:com.jetbrains.php.tools.quality.psalm.PsalmProjectConfiguration
+- com.jetbrains.php.tools.quality.QualityToolProjectConfiguration
+- com.intellij.openapi.components.PersistentStateComponent
+- <init>():V
+- s:getInstance(com.intellij.openapi.project.Project):com.jetbrains.php.tools.quality.psalm.PsalmProjectConfiguration
+- p:getQualityToolType():com.jetbrains.php.tools.quality.QualityToolType
+- getState():com.jetbrains.php.tools.quality.psalm.PsalmProjectConfiguration
+- loadState(com.jetbrains.php.tools.quality.psalm.PsalmProjectConfiguration):V
+f:com.jetbrains.php.tools.quality.psalm.PsalmQualityToolType
+- com.jetbrains.php.tools.quality.QualityToolType
+- sf:INSTANCE:com.jetbrains.php.tools.quality.psalm.PsalmQualityToolType
+- getConfigurationManager(com.intellij.openapi.project.Project):com.jetbrains.php.tools.quality.QualityToolConfigurationManager
+- getDisplayName():java.lang.String
+- getHelpTopic():java.lang.String
+- getInspectionId():java.lang.String
+- getQualityToolBlackList(com.intellij.openapi.project.Project):com.jetbrains.php.tools.quality.QualityToolBlackList
+f:com.jetbrains.php.tools.quality.psalm.PsalmReportParser
+- sf:COLUMN_NUMBER_ATTR:java.lang.String
+- sf:ERROR_TAG:java.lang.String
+- sf:FILE_NAME_ATTR:java.lang.String
+- sf:FILE_TAG:java.lang.String
+- sf:LINE_NUMBER_ATTR:java.lang.String
+- sf:MESSAGE_ATTR:java.lang.String
+- sf:SEVERITY_ATTR:java.lang.String
+- sf:WARNING_TAG:java.lang.String
+- <init>():V
+- parse(java.lang.CharSequence):java.util.List
