@@ -16,6 +16,7 @@ import com.jetbrains.php.tools.quality.QualityToolConfiguration;
 import com.jetbrains.php.tools.quality.QualityToolMessageProcessor;
 import com.jetbrains.php.tools.quality.QualityToolType;
 import com.jetbrains.php.util.PhpPathUtils;
+import org.jetbrains.annotations.ApiStatus;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
@@ -28,6 +29,7 @@ import java.util.List;
 import static com.intellij.util.containers.ContainerUtil.emptyList;
 import static com.jetbrains.php.tools.quality.QualityToolProcessCreator.getToolOutput;
 
+@ApiStatus.Internal
 public class PsalmAnnotatorProxy extends QualityToolAnnotator<PsalmValidationInspection> {
   private static final Logger LOG = Logger.getInstance(PsalmAnnotatorProxy.class);
   public static final PsalmAnnotatorProxy INSTANCE = new PsalmAnnotatorProxy();

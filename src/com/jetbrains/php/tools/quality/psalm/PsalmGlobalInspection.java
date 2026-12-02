@@ -19,6 +19,7 @@ import com.jetbrains.php.tools.quality.ParsedProblem;
 import com.jetbrains.php.tools.quality.QualityToolValidationException;
 import com.jetbrains.php.tools.quality.QualityToolValidationGlobalInspection;
 import com.jetbrains.php.util.PhpPathUtils;
+import org.jetbrains.annotations.ApiStatus;
 import org.jetbrains.annotations.NonNls;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
@@ -38,6 +39,7 @@ import static com.jetbrains.php.tools.quality.QualityToolAnnotator.updateToLocal
 import static com.jetbrains.php.tools.quality.QualityToolErrorReporterKt.PHP_QUALITY_TOOLS_NOTIFICATION_GROUP;
 import static com.jetbrains.php.tools.quality.QualityToolProcessCreator.getToolOutput;
 
+@ApiStatus.Internal
 public class PsalmGlobalInspection extends QualityToolValidationGlobalInspection {
   public @NlsSafe String config = "";
   public boolean showInfo = false;

@@ -11,10 +11,12 @@ import com.intellij.ui.dsl.builder.panel
 import com.jetbrains.php.config.interpreters.PhpTextFieldWithSdkBasedBrowse
 import com.jetbrains.php.tools.quality.QualityToolConfigurationComboBox
 import com.jetbrains.php.tools.quality.QualityToolsOptionsPanel
+import org.jetbrains.annotations.ApiStatus
 import javax.swing.JPanel
 import javax.swing.SwingConstants
 import javax.swing.event.DocumentEvent
 
+@ApiStatus.Internal
 class PsalmOptionsPanel(
   project: Project,
   private val myComboBox: QualityToolConfigurationComboBox<*>,

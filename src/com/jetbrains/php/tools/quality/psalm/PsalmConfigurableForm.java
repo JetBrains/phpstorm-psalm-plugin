@@ -6,11 +6,13 @@ import com.intellij.openapi.util.Version;
 import com.jetbrains.php.PhpBundle;
 import com.jetbrains.php.tools.quality.QualityToolConfigurableForm;
 import com.jetbrains.php.tools.quality.QualityToolType;
+import org.jetbrains.annotations.ApiStatus;
 import org.jetbrains.annotations.NonNls;
 import org.jetbrains.annotations.NotNull;
 
 import static com.jetbrains.php.tools.quality.psalm.PsalmConfigurationBaseManager.PSALM;
 
+@ApiStatus.Internal
 public class PsalmConfigurableForm<C extends PsalmConfiguration> extends QualityToolConfigurableForm<C> {
 
   public PsalmConfigurableForm(@NotNull Project project, @NotNull C configuration) {

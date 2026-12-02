@@ -5,7 +5,9 @@ import com.intellij.openapi.project.Project
 import com.intellij.openapi.startup.ProjectActivity
 import com.intellij.profile.codeInspection.InspectionProfileManager
 import com.intellij.util.PlatformUtils
+import org.jetbrains.annotations.ApiStatus
 
+@ApiStatus.Internal
 class PsalmSettingsTransferStartupActivity : ProjectActivity {
   override suspend fun execute(project: Project) {
     if (project.isDefault) {
