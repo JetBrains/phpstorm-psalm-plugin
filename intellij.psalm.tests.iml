@@ -39,5 +39,6 @@
     <orderEntry type="module" module-name="intellij.php.backend.testFramework" scope="TEST" />
     <orderEntry type="module" module-name="intellij.psalm.testFramework" scope="TEST" />
     <orderEntry type="module" module-name="intellij.libraries.assertj.core" scope="TEST" />
+    <orderEntry type="module" module-name="intellij.php.frontback.impl.testFramework" scope="TEST" />
   </component>
 </module>
