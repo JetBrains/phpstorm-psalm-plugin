@@ -21,7 +21,8 @@ public class PsalmConfigurable extends QualityToolProjectConfigurableForm implem
     return "settings.php.quality.tools.psalm";
   }
   @Override
-  protected QualityToolsOptionsPanel getQualityToolOptionPanel(QualityToolConfigurationComboBox configurationBox, Runnable validate) {
+  protected @NotNull QualityToolsOptionsPanel getQualityToolOptionPanel(@NotNull QualityToolConfigurationComboBox configurationBox,
+                                                                        @NotNull Runnable validate) {
     return new PsalmOptionsPanel(myProject, configurationBox, validate);
   }
 
