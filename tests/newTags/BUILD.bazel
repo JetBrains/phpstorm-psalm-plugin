@@ -20,6 +20,8 @@ jvm_library(
         # do not sort,
         "//phpstorm:php-resources",
         "@community//platform/main/intellij.platform.monolith.main:monolith-main",
+        "@community//xml/plugin",
+        "@community//platform/testRunner/plugin",
     ],
     deps = [
         # do not sort,
